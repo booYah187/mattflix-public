@@ -6,6 +6,21 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Up in Smoke</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332607</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Up_in_Smoke-poster.jpg" alt="Up in Smoke poster" /><br/><br/><a href="https://www.imdb.com/title/tt0078446/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Clayface</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332603</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Clayface-poster.jpg" alt="Clayface poster" /><br/><br/><a href="https://www.imdb.com/title/tt34890576/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Ted 2</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332496</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Ted_2-poster.jpg" alt="Ted 2 poster" /><br/><br/><a href="https://www.imdb.com/title/tt2637276/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Exorcist III</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332482</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Exorcist_III-poster.jpg" alt="The Exorcist III poster" /><br/><br/><a href="https://www.imdb.com/title/tt0099528/">View on IMDb</a>]]></description>
@@ -114,21 +129,6 @@
       <title>Men & Chicken</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331099</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Men_&_Chicken-poster.jpg" alt="Men & Chicken poster" /><br/><br/><a href="https://www.imdb.com/title/tt3877674/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Tax Collector</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331058</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Tax_Collector-poster.jpg" alt="The Tax Collector poster" /><br/><br/><a href="https://www.imdb.com/title/tt8461224/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Notorious</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331057</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Notorious-poster.jpg" alt="Notorious poster" /><br/><br/><a href="https://www.imdb.com/title/tt0472198/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Maggie Moore(s)</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331023</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Maggie_Moore(s)-poster.jpg" alt="Maggie Moore(s) poster" /><br/><br/><a href="https://www.imdb.com/title/tt14181816/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

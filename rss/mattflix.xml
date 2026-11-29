@@ -6,6 +6,26 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Up in Smoke</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332607</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Up_in_Smoke-poster.jpg" alt="Up in Smoke poster" /><br/><br/><a href="https://www.imdb.com/title/tt0078446/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Clayface</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332603</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Clayface-poster.jpg" alt="Clayface poster" /><br/><br/><a href="https://www.imdb.com/title/tt34890576/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Gentlemen</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332515</link>
+      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Gentlemen-poster.jpg" alt="The Gentlemen poster" /><br/><br/><a href="https://www.imdb.com/title/tt13210838/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Ted 2</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332496</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Ted_2-poster.jpg" alt="Ted 2 poster" /><br/><br/><a href="https://www.imdb.com/title/tt2637276/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Exorcist III</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332482</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Exorcist_III-poster.jpg" alt="The Exorcist III poster" /><br/><br/><a href="https://www.imdb.com/title/tt0099528/">View on IMDb</a>]]></description>
@@ -484,26 +504,6 @@
       <title>The Devil's Own</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330151</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Devil's_Own-poster.jpg" alt="The Devil's Own poster" /><br/><br/><a href="https://www.imdb.com/title/tt0118972/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Blood Rage</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330145</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Blood_Rage-poster.jpg" alt="Blood Rage poster" /><br/><br/><a href="https://www.imdb.com/title/tt0085253/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Jericho (2006)</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330021</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Jericho_(2006)-poster.jpg" alt="Jericho (2006) poster" /><br/><br/><a href="https://www.imdb.com/title/tt0805663/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>My Bodyguard</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330016</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/My_Bodyguard-poster.jpg" alt="My Bodyguard poster" /><br/><br/><a href="https://www.imdb.com/title/tt0081207/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Blair Witch Project</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=329984</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Blair_Witch_Project-poster.jpg" alt="The Blair Witch Project poster" /><br/><br/><a href="https://www.imdb.com/title/tt0185937/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
