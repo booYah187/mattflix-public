@@ -6,6 +6,11 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Them</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332623</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Them-poster.jpg" alt="Them poster" /><br/><br/><a href="https://www.imdb.com/title/tt0465203/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Up in Smoke</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332607</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Up_in_Smoke-poster.jpg" alt="Up in Smoke poster" /><br/><br/><a href="https://www.imdb.com/title/tt0078446/">View on IMDb</a>]]></description>
@@ -499,11 +504,6 @@
       <title>Night School</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330160</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Night_School-poster.jpg" alt="Night School poster" /><br/><br/><a href="https://www.imdb.com/title/tt0082812/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Devil's Own</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330151</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Devil's_Own-poster.jpg" alt="The Devil's Own poster" /><br/><br/><a href="https://www.imdb.com/title/tt0118972/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

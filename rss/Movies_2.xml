@@ -6,6 +6,11 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Them</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332623</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Them-poster.jpg" alt="Them poster" /><br/><br/><a href="https://www.imdb.com/title/tt0465203/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Up in Smoke</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332607</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Up_in_Smoke-poster.jpg" alt="Up in Smoke poster" /><br/><br/><a href="https://www.imdb.com/title/tt0078446/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>Con Air</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331107</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Con_Air-poster.jpg" alt="Con Air poster" /><br/><br/><a href="https://www.imdb.com/title/tt0118880/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Men & Chicken</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331099</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Men_&_Chicken-poster.jpg" alt="Men & Chicken poster" /><br/><br/><a href="https://www.imdb.com/title/tt3877674/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
