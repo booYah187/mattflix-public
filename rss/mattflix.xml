@@ -6,6 +6,16 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Case 39</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332641</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Case_39-poster.jpg" alt="Case 39 poster" /><br/><br/><a href="https://www.imdb.com/title/tt0795351/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Whalefall</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332638</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Whalefall-poster.jpg" alt="Whalefall poster" /><br/><br/><a href="https://www.imdb.com/title/tt28535715/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Them</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332623</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Them-poster.jpg" alt="Them poster" /><br/><br/><a href="https://www.imdb.com/title/tt0465203/">View on IMDb</a>]]></description>
@@ -494,16 +504,6 @@
       <title>Dexter: New Blood</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330185</link>
       <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Dexter_New_Blood-poster.jpg" alt="Dexter: New Blood poster" /><br/><br/><a href="https://www.imdb.com/title/tt14164730/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Sleepaway Camp</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330161</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Sleepaway_Camp-poster.jpg" alt="Sleepaway Camp poster" /><br/><br/><a href="https://www.imdb.com/title/tt0086320/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Night School</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330160</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Night_School-poster.jpg" alt="Night School poster" /><br/><br/><a href="https://www.imdb.com/title/tt0082812/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
