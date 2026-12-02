@@ -6,6 +6,21 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>The King's Man</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332683</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_King's_Man-poster.jpg" alt="The King's Man poster" /><br/><br/><a href="https://www.imdb.com/title/tt6856242/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Kingsman: The Golden Circle</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332652</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Kingsman_The_Golden_Circle-poster.jpg" alt="Kingsman: The Golden Circle poster" /><br/><br/><a href="https://www.imdb.com/title/tt4649466/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Kingsman: The Secret Service</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332653</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Kingsman_The_Secret_Service-poster.jpg" alt="Kingsman: The Secret Service poster" /><br/><br/><a href="https://www.imdb.com/title/tt2802144/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Case 39</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332641</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Case_39-poster.jpg" alt="Case 39 poster" /><br/><br/><a href="https://www.imdb.com/title/tt0795351/">View on IMDb</a>]]></description>
@@ -489,21 +504,6 @@
       <title>Death Valley</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330215</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Death_Valley-poster.jpg" alt="Death Valley poster" /><br/><br/><a href="https://www.imdb.com/title/tt0083805/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Water, Water Every Hare</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330214</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Water,_Water_Every_Hare-poster.jpg" alt="Water, Water Every Hare poster" /><br/><br/><a href="https://www.imdb.com/title/tt0045315/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Hair-Raising Hare</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330213</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Hair-Raising_Hare-poster.jpg" alt="Hair-Raising Hare poster" /><br/><br/><a href="https://www.imdb.com/title/tt0038586/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Dexter: New Blood</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330185</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Dexter_New_Blood-poster.jpg" alt="Dexter: New Blood poster" /><br/><br/><a href="https://www.imdb.com/title/tt14164730/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

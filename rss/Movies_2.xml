@@ -6,6 +6,21 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>The King's Man</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332683</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_King's_Man-poster.jpg" alt="The King's Man poster" /><br/><br/><a href="https://www.imdb.com/title/tt6856242/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Kingsman: The Golden Circle</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332652</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Kingsman_The_Golden_Circle-poster.jpg" alt="Kingsman: The Golden Circle poster" /><br/><br/><a href="https://www.imdb.com/title/tt4649466/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Kingsman: The Secret Service</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332653</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Kingsman_The_Secret_Service-poster.jpg" alt="Kingsman: The Secret Service poster" /><br/><br/><a href="https://www.imdb.com/title/tt2802144/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Case 39</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332641</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Case_39-poster.jpg" alt="Case 39 poster" /><br/><br/><a href="https://www.imdb.com/title/tt0795351/">View on IMDb</a>]]></description>
@@ -114,21 +129,6 @@
       <title>Madden</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331168</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Madden-poster.jpg" alt="Madden poster" /><br/><br/><a href="https://www.imdb.com/title/tt24818230/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Flickering Lights</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331158</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Flickering_Lights-poster.jpg" alt="Flickering Lights poster" /><br/><br/><a href="https://www.imdb.com/title/tt0236027/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Green Butchers</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331143</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Green_Butchers-poster.jpg" alt="The Green Butchers poster" /><br/><br/><a href="https://www.imdb.com/title/tt0342492/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Brothers</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331141</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Brothers-poster.jpg" alt="Brothers poster" /><br/><br/><a href="https://www.imdb.com/title/tt0765010/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
