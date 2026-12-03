@@ -6,6 +6,16 @@
     <description>Recently added Family from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>The Year Without a Santa Claus</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332696</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Year_Without_a_Santa_Claus-poster.jpg" alt="The Year Without a Santa Claus poster" /><br/><br/><a href="https://www.imdb.com/title/tt0072424/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Rudolph the Red-Nosed Reindeer</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332684</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Rudolph_the_Red-Nosed_Reindeer-poster.jpg" alt="Rudolph the Red-Nosed Reindeer poster" /><br/><br/><a href="https://www.imdb.com/title/tt0058536/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Minions & Monsters</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331883</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Minions_&_Monsters-poster.jpg" alt="Minions & Monsters poster" /><br/><br/><a href="https://www.imdb.com/title/tt32890033/">View on IMDb</a>]]></description>
@@ -119,16 +129,6 @@
       <title>X-Men: The Animated Series</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=328345</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/X-Men_The_Animated_Series-poster.jpg" alt="X-Men: The Animated Series poster" /><br/><br/><a href="https://www.imdb.com/title/tt0103584/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Cop and ½</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=327820</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Cop_and_½-poster.jpg" alt="Cop and ½ poster" /><br/><br/><a href="https://www.imdb.com/title/tt0106613/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Hook</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=326830</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Hook-poster.jpg" alt="Hook poster" /><br/><br/><a href="https://www.imdb.com/title/tt0102057/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

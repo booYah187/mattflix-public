@@ -6,6 +6,11 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Heavy Metal</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332704</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Heavy_Metal-poster.jpg" alt="Heavy Metal poster" /><br/><br/><a href="https://www.imdb.com/title/tt0082509/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The King's Man</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332683</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_King's_Man-poster.jpg" alt="The King's Man poster" /><br/><br/><a href="https://www.imdb.com/title/tt6856242/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>Eyes Wide Shut</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331313</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Eyes_Wide_Shut-poster.jpg" alt="Eyes Wide Shut poster" /><br/><br/><a href="https://www.imdb.com/title/tt0120663/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Madden</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331168</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Madden-poster.jpg" alt="Madden poster" /><br/><br/><a href="https://www.imdb.com/title/tt24818230/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

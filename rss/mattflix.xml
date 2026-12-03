@@ -6,6 +6,21 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Heavy Metal</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332704</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Heavy_Metal-poster.jpg" alt="Heavy Metal poster" /><br/><br/><a href="https://www.imdb.com/title/tt0082509/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Year Without a Santa Claus</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332696</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Year_Without_a_Santa_Claus-poster.jpg" alt="The Year Without a Santa Claus poster" /><br/><br/><a href="https://www.imdb.com/title/tt0072424/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Rudolph the Red-Nosed Reindeer</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332684</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Rudolph_the_Red-Nosed_Reindeer-poster.jpg" alt="Rudolph the Red-Nosed Reindeer poster" /><br/><br/><a href="https://www.imdb.com/title/tt0058536/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The King's Man</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332683</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_King's_Man-poster.jpg" alt="The King's Man poster" /><br/><br/><a href="https://www.imdb.com/title/tt6856242/">View on IMDb</a>]]></description>
@@ -489,21 +504,6 @@
       <title>Ghostwatch</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330324</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Ghostwatch-poster.jpg" alt="Ghostwatch poster" /><br/><br/><a href="https://www.imdb.com/title/tt0200659/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Kin</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330239</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Kin-poster.jpg" alt="Kin poster" /><br/><br/><a href="https://www.imdb.com/title/tt13444408/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Phantom of the Paradise</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330222</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Phantom_of_the_Paradise-poster.jpg" alt="Phantom of the Paradise poster" /><br/><br/><a href="https://www.imdb.com/title/tt0071994/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Death Valley</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330215</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Death_Valley-poster.jpg" alt="Death Valley poster" /><br/><br/><a href="https://www.imdb.com/title/tt0083805/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
