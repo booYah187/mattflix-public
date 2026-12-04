@@ -6,6 +6,11 @@
     <description>Recently added Series from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Godless</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332710</link>
+      <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Godless-poster.jpg" alt="Godless poster" /><br/><br/><a href="https://www.imdb.com/title/tt5516154/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Gentlemen</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332515</link>
       <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Gentlemen-poster.jpg" alt="The Gentlemen poster" /><br/><br/><a href="https://www.imdb.com/title/tt13210838/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>East of Eden (2026)</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=329426</link>
       <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/East_of_Eden_(2026)-poster.jpg" alt="East of Eden (2026) poster" /><br/><br/><a href="https://www.imdb.com/title/tt21097264/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Mint</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=329205</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Mint-poster.jpg" alt="Mint poster" /><br/><br/><a href="https://www.imdb.com/title/tt36363511/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
