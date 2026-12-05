@@ -6,6 +6,21 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>The Good Daughter (2026)</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332805</link>
+      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Good_Daughter_(2026)-poster.jpg" alt="The Good Daughter (2026) poster" /><br/><br/><a href="https://www.imdb.com/title/tt31842126/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Pillars of the Earth</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332771</link>
+      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Pillars_of_the_Earth-poster.jpg" alt="The Pillars of the Earth poster" /><br/><br/><a href="https://www.imdb.com/title/tt1453159/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>DreamQuil</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332753</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/DreamQuil-poster.jpg" alt="DreamQuil poster" /><br/><br/><a href="https://www.imdb.com/title/tt27733119/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Godless</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332710</link>
       <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Godless-poster.jpg" alt="Godless poster" /><br/><br/><a href="https://www.imdb.com/title/tt5516154/">View on IMDb</a>]]></description>
@@ -489,21 +504,6 @@
       <title>Return to Halloweentown</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330366</link>
       <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Return_to_Halloweentown-poster.jpg" alt="Return to Halloweentown poster" /><br/><br/><a href="https://www.imdb.com/title/tt0816520/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Halloweentown II: Kalabar's Revenge</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330362</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Halloweentown_II_Kalabar's_Revenge-poster.jpg" alt="Halloweentown II: Kalabar's Revenge poster" /><br/><br/><a href="https://www.imdb.com/title/tt0274761/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Halloweentown High</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330335</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Halloweentown_High-poster.jpg" alt="Halloweentown High poster" /><br/><br/><a href="https://www.imdb.com/title/tt0414078/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Halloweentown</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330334</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Halloweentown-poster.jpg" alt="Halloweentown poster" /><br/><br/><a href="https://www.imdb.com/title/tt0173886/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

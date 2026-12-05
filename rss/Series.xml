@@ -6,6 +6,16 @@
     <description>Recently added Series from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>The Good Daughter (2026)</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332805</link>
+      <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Good_Daughter_(2026)-poster.jpg" alt="The Good Daughter (2026) poster" /><br/><br/><a href="https://www.imdb.com/title/tt31842126/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Pillars of the Earth</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332771</link>
+      <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Pillars_of_the_Earth-poster.jpg" alt="The Pillars of the Earth poster" /><br/><br/><a href="https://www.imdb.com/title/tt1453159/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Godless</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332710</link>
       <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Godless-poster.jpg" alt="Godless poster" /><br/><br/><a href="https://www.imdb.com/title/tt5516154/">View on IMDb</a>]]></description>
@@ -119,16 +129,6 @@
       <title>Crystal Lake</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=329668</link>
       <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Crystal_Lake-poster.jpg" alt="Crystal Lake poster" /><br/><br/><a href="https://www.imdb.com/title/tt23148340/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Below</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=329543</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Below-poster.jpg" alt="Below poster" /><br/><br/><a href="https://www.imdb.com/title/tt35934755/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>East of Eden (2026)</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=329426</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/East_of_Eden_(2026)-poster.jpg" alt="East of Eden (2026) poster" /><br/><br/><a href="https://www.imdb.com/title/tt21097264/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
