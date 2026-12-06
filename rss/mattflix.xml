@@ -6,6 +6,11 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>American Gods</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332828</link>
+      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/American_Gods-poster.jpg" alt="American Gods poster" /><br/><br/><a href="https://www.imdb.com/title/tt1898069/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Good Daughter (2026)</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332805</link>
       <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Good_Daughter_(2026)-poster.jpg" alt="The Good Daughter (2026) poster" /><br/><br/><a href="https://www.imdb.com/title/tt31842126/">View on IMDb</a>]]></description>
@@ -499,11 +504,6 @@
       <title>Brand New Cherry Flavor</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330378</link>
       <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Brand_New_Cherry_Flavor-poster.jpg" alt="Brand New Cherry Flavor poster" /><br/><br/><a href="https://www.imdb.com/title/tt11343600/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Return to Halloweentown</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330366</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Return_to_Halloweentown-poster.jpg" alt="Return to Halloweentown poster" /><br/><br/><a href="https://www.imdb.com/title/tt0816520/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
