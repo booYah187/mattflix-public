@@ -6,6 +6,11 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Klara and the Sun</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333038</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Klara_and_the_Sun-poster.jpg" alt="Klara and the Sun poster" /><br/><br/><a href="https://www.imdb.com/title/tt14371256/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>DreamQuil</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332753</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/DreamQuil-poster.jpg" alt="DreamQuil poster" /><br/><br/><a href="https://www.imdb.com/title/tt27733119/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>Men in Black 3</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331446</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Men_in_Black_3-poster.jpg" alt="Men in Black 3 poster" /><br/><br/><a href="https://www.imdb.com/title/tt1409024/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Men in Black II</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331427</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Men_in_Black_II-poster.jpg" alt="Men in Black II poster" /><br/><br/><a href="https://www.imdb.com/title/tt0120912/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

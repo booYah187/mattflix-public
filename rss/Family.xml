@@ -6,6 +6,11 @@
     <description>Recently added Family from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Wildwood</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333039</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Wildwood-poster.jpg" alt="Wildwood poster" /><br/><br/><a href="https://www.imdb.com/title/tt2056785/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Year Without a Santa Claus</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332696</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Year_Without_a_Santa_Claus-poster.jpg" alt="The Year Without a Santa Claus poster" /><br/><br/><a href="https://www.imdb.com/title/tt0072424/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>Bugs Bunny's 3rd Movie: 1001 Rabbit Tales</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=329049</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Bugs_Bunny's_3rd_Movie_1001_Rabbit_Tales-poster.jpg" alt="Bugs Bunny's 3rd Movie: 1001 Rabbit Tales poster" /><br/><br/><a href="https://www.imdb.com/title/tt0083701/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>X-Men: The Animated Series</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=328345</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/X-Men_The_Animated_Series-poster.jpg" alt="X-Men: The Animated Series poster" /><br/><br/><a href="https://www.imdb.com/title/tt0103584/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
