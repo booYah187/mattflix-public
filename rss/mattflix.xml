@@ -6,6 +6,11 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>How to Rob a Bank</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333043</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/How_to_Rob_a_Bank-poster.jpg" alt="How to Rob a Bank poster" /><br/><br/><a href="https://www.imdb.com/title/tt35866986/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Wildwood</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333039</link>
       <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Wildwood-poster.jpg" alt="Wildwood poster" /><br/><br/><a href="https://www.imdb.com/title/tt2056785/">View on IMDb</a>]]></description>
@@ -499,11 +504,6 @@
       <title>Jamesy Boy</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330411</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Jamesy_Boy-poster.jpg" alt="Jamesy Boy poster" /><br/><br/><a href="https://www.imdb.com/title/tt1673734/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Alita: Battle Angel</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330410</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Alita_Battle_Angel-poster.jpg" alt="Alita: Battle Angel poster" /><br/><br/><a href="https://www.imdb.com/title/tt0437086/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
