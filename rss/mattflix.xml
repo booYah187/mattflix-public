@@ -6,6 +6,11 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Atlanta</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333044</link>
+      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Atlanta-poster.jpg" alt="Atlanta poster" /><br/><br/><a href="https://www.imdb.com/title/tt4288182/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>How to Rob a Bank</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333043</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/How_to_Rob_a_Bank-poster.jpg" alt="How to Rob a Bank poster" /><br/><br/><a href="https://www.imdb.com/title/tt35866986/">View on IMDb</a>]]></description>
@@ -499,11 +504,6 @@
       <title>Primetime</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330419</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Primetime-poster.jpg" alt="Primetime poster" /><br/><br/><a href="https://www.imdb.com/title/tt34206385/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Jamesy Boy</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330411</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Jamesy_Boy-poster.jpg" alt="Jamesy Boy poster" /><br/><br/><a href="https://www.imdb.com/title/tt1673734/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
