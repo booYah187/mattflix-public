@@ -6,6 +6,26 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>The Murder of JonBenét Ramsey</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333229</link>
+      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Murder_of_JonBenét_Ramsey-poster.jpg" alt="The Murder of JonBenét Ramsey poster" /><br/><br/><a href="https://www.imdb.com/title/tt31614143/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Limehouse Golem</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333221</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Limehouse_Golem-poster.jpg" alt="The Limehouse Golem poster" /><br/><br/><a href="https://www.imdb.com/title/tt4733640/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Raven</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333219</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Raven-poster.jpg" alt="The Raven poster" /><br/><br/><a href="https://www.imdb.com/title/tt1486192/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Dracula Untold</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333214</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Dracula_Untold-poster.jpg" alt="Dracula Untold poster" /><br/><br/><a href="https://www.imdb.com/title/tt0829150/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Atlanta</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333044</link>
       <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Atlanta-poster.jpg" alt="Atlanta poster" /><br/><br/><a href="https://www.imdb.com/title/tt4288182/">View on IMDb</a>]]></description>
@@ -484,26 +504,6 @@
       <title>Stalag 17</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330432</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Stalag_17-poster.jpg" alt="Stalag 17 poster" /><br/><br/><a href="https://www.imdb.com/title/tt0046359/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Day After Tomorrow</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330444</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Day_After_Tomorrow-poster.jpg" alt="The Day After Tomorrow poster" /><br/><br/><a href="https://www.imdb.com/title/tt0319262/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Your Mother Your Mother Your Mother</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330427</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Your_Mother_Your_Mother_Your_Mother-poster.jpg" alt="Your Mother Your Mother Your Mother poster" /><br/><br/><a href="https://www.imdb.com/title/tt35856037/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Bloodstained Ivory</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330420</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Bloodstained_Ivory-poster.jpg" alt="Bloodstained Ivory poster" /><br/><br/><a href="https://www.imdb.com/title/tt27172706/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Primetime</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330419</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Primetime-poster.jpg" alt="Primetime poster" /><br/><br/><a href="https://www.imdb.com/title/tt34206385/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

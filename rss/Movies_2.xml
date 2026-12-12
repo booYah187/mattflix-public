@@ -6,6 +6,21 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>The Limehouse Golem</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333221</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Limehouse_Golem-poster.jpg" alt="The Limehouse Golem poster" /><br/><br/><a href="https://www.imdb.com/title/tt4733640/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Raven</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333219</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Raven-poster.jpg" alt="The Raven poster" /><br/><br/><a href="https://www.imdb.com/title/tt1486192/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Dracula Untold</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333214</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Dracula_Untold-poster.jpg" alt="Dracula Untold poster" /><br/><br/><a href="https://www.imdb.com/title/tt0829150/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>How to Rob a Bank</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333043</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/How_to_Rob_a_Bank-poster.jpg" alt="How to Rob a Bank poster" /><br/><br/><a href="https://www.imdb.com/title/tt35866986/">View on IMDb</a>]]></description>
@@ -114,21 +129,6 @@
       <title>It's a Wonderful Knife</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331522</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/It's_a_Wonderful_Knife-poster.jpg" alt="It's a Wonderful Knife poster" /><br/><br/><a href="https://www.imdb.com/title/tt27619382/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Family Man</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331494</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Family_Man-poster.jpg" alt="The Family Man poster" /><br/><br/><a href="https://www.imdb.com/title/tt0218967/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Ref</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331481</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Ref-poster.jpg" alt="The Ref poster" /><br/><br/><a href="https://www.imdb.com/title/tt0110955/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Black Christmas</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331460</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Black_Christmas-poster.jpg" alt="Black Christmas poster" /><br/><br/><a href="https://www.imdb.com/title/tt0071222/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
