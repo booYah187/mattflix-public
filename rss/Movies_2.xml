@@ -6,6 +6,11 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Great Expectations</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333292</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Great_Expectations-poster.jpg" alt="Great Expectations poster" /><br/><br/><a href="https://www.imdb.com/title/tt0119223/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Limehouse Golem</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333221</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Limehouse_Golem-poster.jpg" alt="The Limehouse Golem poster" /><br/><br/><a href="https://www.imdb.com/title/tt4733640/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>There's Something in the Barn</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331537</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/There's_Something_in_the_Barn-poster.jpg" alt="There's Something in the Barn poster" /><br/><br/><a href="https://www.imdb.com/title/tt23060796/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>It's a Wonderful Knife</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331522</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/It's_a_Wonderful_Knife-poster.jpg" alt="It's a Wonderful Knife poster" /><br/><br/><a href="https://www.imdb.com/title/tt27619382/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
