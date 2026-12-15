@@ -6,6 +6,11 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Antrum</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333293</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Antrum-poster.jpg" alt="Antrum poster" /><br/><br/><a href="https://www.imdb.com/title/tt9213244/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Great Expectations</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333292</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Great_Expectations-poster.jpg" alt="Great Expectations poster" /><br/><br/><a href="https://www.imdb.com/title/tt0119223/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>Motor City</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331540</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Motor_City-poster.jpg" alt="Motor City poster" /><br/><br/><a href="https://www.imdb.com/title/tt2012616/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>There's Something in the Barn</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331537</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/There's_Something_in_the_Barn-poster.jpg" alt="There's Something in the Barn poster" /><br/><br/><a href="https://www.imdb.com/title/tt23060796/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

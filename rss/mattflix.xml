@@ -6,6 +6,11 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Antrum</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333293</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Antrum-poster.jpg" alt="Antrum poster" /><br/><br/><a href="https://www.imdb.com/title/tt9213244/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Great Expectations</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333292</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Great_Expectations-poster.jpg" alt="Great Expectations poster" /><br/><br/><a href="https://www.imdb.com/title/tt0119223/">View on IMDb</a>]]></description>
@@ -499,11 +504,6 @@
       <title>Winchester</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330554</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Winchester-poster.jpg" alt="Winchester poster" /><br/><br/><a href="https://www.imdb.com/title/tt1072748/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Brothers (2026)</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330489</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Brothers_(2026)-poster.jpg" alt="Brothers (2026) poster" /><br/><br/><a href="https://www.imdb.com/title/tt6773088/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
