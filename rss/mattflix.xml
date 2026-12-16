@@ -6,6 +6,31 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>The Only Living Pickpocket In New York</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333378</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Only_Living_Pickpocket_In_New_York-poster.jpg" alt="The Only Living Pickpocket In New York poster" /><br/><br/><a href="https://www.imdb.com/title/tt36482679/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Victorian Psycho</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333330</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Victorian_Psycho-poster.jpg" alt="Victorian Psycho poster" /><br/><br/><a href="https://www.imdb.com/title/tt34374553/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Paper Tiger</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333329</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Paper_Tiger-poster.jpg" alt="Paper Tiger poster" /><br/><br/><a href="https://www.imdb.com/title/tt34385689/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Hershey</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333328</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Hershey-poster.jpg" alt="Hershey poster" /><br/><br/><a href="https://www.imdb.com/title/tt17055444/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Best Pancakes in the County</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333311</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Best_Pancakes_in_the_County-poster.jpg" alt="Best Pancakes in the County poster" /><br/><br/><a href="https://www.imdb.com/title/tt38258118/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Antrum</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333293</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Antrum-poster.jpg" alt="Antrum poster" /><br/><br/><a href="https://www.imdb.com/title/tt9213244/">View on IMDb</a>]]></description>
@@ -479,31 +504,6 @@
       <title>In the Loop</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330568</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/In_the_Loop-poster.jpg" alt="In the Loop poster" /><br/><br/><a href="https://www.imdb.com/title/tt1226774/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>SCTV: The Greatest Show You've Never Heard Of</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330567</link>
-      <description><![CDATA[Library: Documentaries<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/SCTV_The_Greatest_Show_You've_Never_Heard_Of-poster.jpg" alt="SCTV: The Greatest Show You've Never Heard Of poster" /><br/><br/><a href="https://www.imdb.com/title/tt44825373/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>A Prayer for the Dying</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330563</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/A_Prayer_for_the_Dying-poster.jpg" alt="A Prayer for the Dying poster" /><br/><br/><a href="https://www.imdb.com/title/tt31183803/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Heart of the Beast</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330562</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Heart_of_the_Beast-poster.jpg" alt="Heart of the Beast poster" /><br/><br/><a href="https://www.imdb.com/title/tt7526136/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Becky</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330558</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Becky-poster.jpg" alt="Becky poster" /><br/><br/><a href="https://www.imdb.com/title/tt10314450/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Winchester</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330554</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Winchester-poster.jpg" alt="Winchester poster" /><br/><br/><a href="https://www.imdb.com/title/tt1072748/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

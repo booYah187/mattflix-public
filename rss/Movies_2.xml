@@ -6,6 +6,31 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>The Only Living Pickpocket In New York</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333378</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Only_Living_Pickpocket_In_New_York-poster.jpg" alt="The Only Living Pickpocket In New York poster" /><br/><br/><a href="https://www.imdb.com/title/tt36482679/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Victorian Psycho</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333330</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Victorian_Psycho-poster.jpg" alt="Victorian Psycho poster" /><br/><br/><a href="https://www.imdb.com/title/tt34374553/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Paper Tiger</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333329</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Paper_Tiger-poster.jpg" alt="Paper Tiger poster" /><br/><br/><a href="https://www.imdb.com/title/tt34385689/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Hershey</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333328</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Hershey-poster.jpg" alt="Hershey poster" /><br/><br/><a href="https://www.imdb.com/title/tt17055444/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Best Pancakes in the County</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333311</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Best_Pancakes_in_the_County-poster.jpg" alt="Best Pancakes in the County poster" /><br/><br/><a href="https://www.imdb.com/title/tt38258118/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Antrum</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333293</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Antrum-poster.jpg" alt="Antrum poster" /><br/><br/><a href="https://www.imdb.com/title/tt9213244/">View on IMDb</a>]]></description>
@@ -104,31 +129,6 @@
       <title>Street Fighter</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332474</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Street_Fighter-poster.jpg" alt="Street Fighter poster" /><br/><br/><a href="https://www.imdb.com/title/tt27419420/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>9 (short film)</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332065</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/9_(short_film)-poster.jpg" alt="9 (short film) poster" /><br/><br/><a href="https://www.imdb.com/title/tt0443424/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Wicker</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332050</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Wicker-poster.jpg" alt="Wicker poster" /><br/><br/><a href="https://www.imdb.com/title/tt29611136/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Tony</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332049</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Tony-poster.jpg" alt="Tony poster" /><br/><br/><a href="https://www.imdb.com/title/tt33095251/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Fjord</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331556</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Fjord-poster.jpg" alt="Fjord poster" /><br/><br/><a href="https://www.imdb.com/title/tt35410859/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Motor City</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331540</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Motor_City-poster.jpg" alt="Motor City poster" /><br/><br/><a href="https://www.imdb.com/title/tt2012616/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
