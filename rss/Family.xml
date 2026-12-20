@@ -6,6 +6,11 @@
     <description>Recently added Family from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Toy Story 4</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333414</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Toy_Story_4-poster.jpg" alt="Toy Story 4 poster" /><br/><br/><a href="https://www.imdb.com/title/tt1979376/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Wildwood</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333039</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Wildwood-poster.jpg" alt="Wildwood poster" /><br/><br/><a href="https://www.imdb.com/title/tt2056785/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>Daffy Duck's Quackbusters</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=329052</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Daffy_Duck's_Quackbusters-poster.jpg" alt="Daffy Duck's Quackbusters poster" /><br/><br/><a href="https://www.imdb.com/title/tt0094939/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Bugs Bunny's 3rd Movie: 1001 Rabbit Tales</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=329049</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Bugs_Bunny's_3rd_Movie_1001_Rabbit_Tales-poster.jpg" alt="Bugs Bunny's 3rd Movie: 1001 Rabbit Tales poster" /><br/><br/><a href="https://www.imdb.com/title/tt0083701/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

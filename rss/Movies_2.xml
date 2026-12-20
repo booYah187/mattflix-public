@@ -6,6 +6,11 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>I Play Rocky </title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333393</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/I_Play_Rocky_-poster.jpg" alt="I Play Rocky  poster" /><br/><br/><a href="https://www.imdb.com/title/tt11995650/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Only Living Pickpocket In New York</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333378</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Only_Living_Pickpocket_In_New_York-poster.jpg" alt="The Only Living Pickpocket In New York poster" /><br/><br/><a href="https://www.imdb.com/title/tt36482679/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>The Exorcist III</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332482</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Exorcist_III-poster.jpg" alt="The Exorcist III poster" /><br/><br/><a href="https://www.imdb.com/title/tt0099528/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Street Fighter</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332474</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Street_Fighter-poster.jpg" alt="Street Fighter poster" /><br/><br/><a href="https://www.imdb.com/title/tt27419420/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

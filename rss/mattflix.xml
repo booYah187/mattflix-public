@@ -6,6 +6,16 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Toy Story 4</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333414</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Toy_Story_4-poster.jpg" alt="Toy Story 4 poster" /><br/><br/><a href="https://www.imdb.com/title/tt1979376/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>I Play Rocky </title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333393</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/I_Play_Rocky_-poster.jpg" alt="I Play Rocky  poster" /><br/><br/><a href="https://www.imdb.com/title/tt11995650/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Only Living Pickpocket In New York</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333378</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Only_Living_Pickpocket_In_New_York-poster.jpg" alt="The Only Living Pickpocket In New York poster" /><br/><br/><a href="https://www.imdb.com/title/tt36482679/">View on IMDb</a>]]></description>
@@ -494,16 +504,6 @@
       <title>The Odyssey</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330581</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Odyssey-poster.jpg" alt="The Odyssey poster" /><br/><br/><a href="https://www.imdb.com/title/tt33764258/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Kneecap</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330569</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Kneecap-poster.jpg" alt="Kneecap poster" /><br/><br/><a href="https://www.imdb.com/title/tt27367464/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>In the Loop</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330568</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/In_the_Loop-poster.jpg" alt="In the Loop poster" /><br/><br/><a href="https://www.imdb.com/title/tt1226774/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
