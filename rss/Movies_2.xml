@@ -6,6 +6,26 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>The Killer Inside Me</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333428</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Killer_Inside_Me-poster.jpg" alt="The Killer Inside Me poster" /><br/><br/><a href="https://www.imdb.com/title/tt0954947/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Onion Field</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333427</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Onion_Field-poster.jpg" alt="The Onion Field poster" /><br/><br/><a href="https://www.imdb.com/title/tt0079668/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Ain't Them Bodies Saints</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333426</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Ain't_Them_Bodies_Saints-poster.jpg" alt="Ain't Them Bodies Saints poster" /><br/><br/><a href="https://www.imdb.com/title/tt2388637/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Graduate</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333418</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Graduate-poster.jpg" alt="The Graduate poster" /><br/><br/><a href="https://www.imdb.com/title/tt0061722/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>I Play Rocky </title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333393</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/I_Play_Rocky_-poster.jpg" alt="I Play Rocky  poster" /><br/><br/><a href="https://www.imdb.com/title/tt11995650/">View on IMDb</a>]]></description>
@@ -109,26 +129,6 @@
       <title>Them</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332623</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Them-poster.jpg" alt="Them poster" /><br/><br/><a href="https://www.imdb.com/title/tt0465203/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Up in Smoke</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332607</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Up_in_Smoke-poster.jpg" alt="Up in Smoke poster" /><br/><br/><a href="https://www.imdb.com/title/tt0078446/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Clayface</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332603</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Clayface-poster.jpg" alt="Clayface poster" /><br/><br/><a href="https://www.imdb.com/title/tt34890576/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Ted 2</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332496</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Ted_2-poster.jpg" alt="Ted 2 poster" /><br/><br/><a href="https://www.imdb.com/title/tt2637276/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Exorcist III</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332482</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Exorcist_III-poster.jpg" alt="The Exorcist III poster" /><br/><br/><a href="https://www.imdb.com/title/tt0099528/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

@@ -6,6 +6,36 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Soul</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333462</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Soul-poster.jpg" alt="Soul poster" /><br/><br/><a href="https://www.imdb.com/title/tt2948372/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Coco</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333441</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Coco-poster.jpg" alt="Coco poster" /><br/><br/><a href="https://www.imdb.com/title/tt2380307/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Killer Inside Me</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333428</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Killer_Inside_Me-poster.jpg" alt="The Killer Inside Me poster" /><br/><br/><a href="https://www.imdb.com/title/tt0954947/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Onion Field</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333427</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Onion_Field-poster.jpg" alt="The Onion Field poster" /><br/><br/><a href="https://www.imdb.com/title/tt0079668/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Ain't Them Bodies Saints</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333426</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Ain't_Them_Bodies_Saints-poster.jpg" alt="Ain't Them Bodies Saints poster" /><br/><br/><a href="https://www.imdb.com/title/tt2388637/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Graduate</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333418</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Graduate-poster.jpg" alt="The Graduate poster" /><br/><br/><a href="https://www.imdb.com/title/tt0061722/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Toy Story 4</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333414</link>
       <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Toy_Story_4-poster.jpg" alt="Toy Story 4 poster" /><br/><br/><a href="https://www.imdb.com/title/tt1979376/">View on IMDb</a>]]></description>
@@ -474,36 +504,6 @@
       <title>American Gladiators</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330673</link>
       <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/American_Gladiators-poster.jpg" alt="American Gladiators poster" /><br/><br/><a href="https://www.imdb.com/title/tt0096532/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The 13th Warrior</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330664</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_13th_Warrior-poster.jpg" alt="The 13th Warrior poster" /><br/><br/><a href="https://www.imdb.com/title/tt0120657/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Santa Clarita Diet</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330605</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Santa_Clarita_Diet-poster.jpg" alt="Santa Clarita Diet poster" /><br/><br/><a href="https://www.imdb.com/title/tt5580540/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Terror Train</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330599</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Terror_Train-poster.jpg" alt="Terror Train poster" /><br/><br/><a href="https://www.imdb.com/title/tt0081617/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Neighborhood Watch</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330593</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Neighborhood_Watch-poster.jpg" alt="Neighborhood Watch poster" /><br/><br/><a href="https://www.imdb.com/title/tt1714918/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Tragedy Girls</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330582</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Tragedy_Girls-poster.jpg" alt="Tragedy Girls poster" /><br/><br/><a href="https://www.imdb.com/title/tt3859272/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Odyssey</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330581</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Odyssey-poster.jpg" alt="The Odyssey poster" /><br/><br/><a href="https://www.imdb.com/title/tt33764258/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

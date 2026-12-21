@@ -6,6 +6,16 @@
     <description>Recently added Family from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Soul</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333462</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Soul-poster.jpg" alt="Soul poster" /><br/><br/><a href="https://www.imdb.com/title/tt2948372/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Coco</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333441</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Coco-poster.jpg" alt="Coco poster" /><br/><br/><a href="https://www.imdb.com/title/tt2380307/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Toy Story 4</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333414</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Toy_Story_4-poster.jpg" alt="Toy Story 4 poster" /><br/><br/><a href="https://www.imdb.com/title/tt1979376/">View on IMDb</a>]]></description>
@@ -119,16 +129,6 @@
       <title>Space Jam</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=329182</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Space_Jam-poster.jpg" alt="Space Jam poster" /><br/><br/><a href="https://www.imdb.com/title/tt0117705/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Looney Tunes: Back in Action</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=329175</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Looney_Tunes_Back_in_Action-poster.jpg" alt="Looney Tunes: Back in Action poster" /><br/><br/><a href="https://www.imdb.com/title/tt0318155/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Daffy Duck's Quackbusters</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=329052</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Daffy_Duck's_Quackbusters-poster.jpg" alt="Daffy Duck's Quackbusters poster" /><br/><br/><a href="https://www.imdb.com/title/tt0094939/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
