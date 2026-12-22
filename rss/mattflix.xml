@@ -6,6 +6,41 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>The Devils</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333651</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Devils-poster.jpg" alt="The Devils poster" /><br/><br/><a href="https://www.imdb.com/title/tt0066993/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Secret in Their Eyes</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333650</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Secret_in_Their_Eyes-poster.jpg" alt="The Secret in Their Eyes poster" /><br/><br/><a href="https://www.imdb.com/title/tt1305806/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Predestination</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333558</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Predestination-poster.jpg" alt="Predestination poster" /><br/><br/><a href="https://www.imdb.com/title/tt2397535/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Upstream Color</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333555</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Upstream_Color-poster.jpg" alt="Upstream Color poster" /><br/><br/><a href="https://www.imdb.com/title/tt2084989/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Dark Matter (2024)</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333479</link>
+      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Dark_Matter_(2024)-poster.jpg" alt="Dark Matter (2024) poster" /><br/><br/><a href="https://www.imdb.com/title/tt19231492/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Thirteenth Floor</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333467</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Thirteenth_Floor-poster.jpg" alt="The Thirteenth Floor poster" /><br/><br/><a href="https://www.imdb.com/title/tt0139809/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Dead Center</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333466</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Dead_Center-poster.jpg" alt="The Dead Center poster" /><br/><br/><a href="https://www.imdb.com/title/tt8806104/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Soul</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333462</link>
       <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Soul-poster.jpg" alt="Soul poster" /><br/><br/><a href="https://www.imdb.com/title/tt2948372/">View on IMDb</a>]]></description>
@@ -469,41 +504,6 @@
       <title>Of Mice and Men</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330963</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Of_Mice_and_Men-poster.jpg" alt="Of Mice and Men poster" /><br/><br/><a href="https://www.imdb.com/title/tt0105046/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>MobLand</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330907</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/MobLand-poster.jpg" alt="MobLand poster" /><br/><br/><a href="https://www.imdb.com/title/tt31510819/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Bad Apples</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330865</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Bad_Apples-poster.jpg" alt="Bad Apples poster" /><br/><br/><a href="https://www.imdb.com/title/tt29714073/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Blink</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330860</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Blink-poster.jpg" alt="Blink poster" /><br/><br/><a href="https://www.imdb.com/title/tt0109297/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>A River Runs Through It</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330859</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/A_River_Runs_Through_It-poster.jpg" alt="A River Runs Through It poster" /><br/><br/><a href="https://www.imdb.com/title/tt0105265/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Legends of the Fall</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330852</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Legends_of_the_Fall-poster.jpg" alt="Legends of the Fall poster" /><br/><br/><a href="https://www.imdb.com/title/tt0110322/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Other Mommy</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330847</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Other_Mommy-poster.jpg" alt="Other Mommy poster" /><br/><br/><a href="https://www.imdb.com/title/tt36586020/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>American Gladiators</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330673</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/American_Gladiators-poster.jpg" alt="American Gladiators poster" /><br/><br/><a href="https://www.imdb.com/title/tt0096532/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

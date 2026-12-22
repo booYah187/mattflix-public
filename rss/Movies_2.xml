@@ -6,6 +6,36 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>The Devils</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333651</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Devils-poster.jpg" alt="The Devils poster" /><br/><br/><a href="https://www.imdb.com/title/tt0066993/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Secret in Their Eyes</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333650</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Secret_in_Their_Eyes-poster.jpg" alt="The Secret in Their Eyes poster" /><br/><br/><a href="https://www.imdb.com/title/tt1305806/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Predestination</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333558</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Predestination-poster.jpg" alt="Predestination poster" /><br/><br/><a href="https://www.imdb.com/title/tt2397535/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Upstream Color</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333555</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Upstream_Color-poster.jpg" alt="Upstream Color poster" /><br/><br/><a href="https://www.imdb.com/title/tt2084989/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Thirteenth Floor</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333467</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Thirteenth_Floor-poster.jpg" alt="The Thirteenth Floor poster" /><br/><br/><a href="https://www.imdb.com/title/tt0139809/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Dead Center</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333466</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Dead_Center-poster.jpg" alt="The Dead Center poster" /><br/><br/><a href="https://www.imdb.com/title/tt8806104/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Killer Inside Me</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333428</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Killer_Inside_Me-poster.jpg" alt="The Killer Inside Me poster" /><br/><br/><a href="https://www.imdb.com/title/tt0954947/">View on IMDb</a>]]></description>
@@ -99,36 +129,6 @@
       <title>Heavy Metal</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332704</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Heavy_Metal-poster.jpg" alt="Heavy Metal poster" /><br/><br/><a href="https://www.imdb.com/title/tt0082509/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The King's Man</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332683</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_King's_Man-poster.jpg" alt="The King's Man poster" /><br/><br/><a href="https://www.imdb.com/title/tt6856242/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Kingsman: The Golden Circle</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332652</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Kingsman_The_Golden_Circle-poster.jpg" alt="Kingsman: The Golden Circle poster" /><br/><br/><a href="https://www.imdb.com/title/tt4649466/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Kingsman: The Secret Service</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332653</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Kingsman_The_Secret_Service-poster.jpg" alt="Kingsman: The Secret Service poster" /><br/><br/><a href="https://www.imdb.com/title/tt2802144/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Case 39</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332641</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Case_39-poster.jpg" alt="Case 39 poster" /><br/><br/><a href="https://www.imdb.com/title/tt0795351/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Whalefall</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332638</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Whalefall-poster.jpg" alt="Whalefall poster" /><br/><br/><a href="https://www.imdb.com/title/tt28535715/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Them</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332623</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Them-poster.jpg" alt="Them poster" /><br/><br/><a href="https://www.imdb.com/title/tt0465203/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
