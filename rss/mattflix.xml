@@ -6,6 +6,11 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>The Guardians of the Galaxy Holiday Special</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333669</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Guardians_of_the_Galaxy_Holiday_Special-poster.jpg" alt="The Guardians of the Galaxy Holiday Special poster" /><br/><br/><a href="https://www.imdb.com/title/tt13623136/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Devils</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333651</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Devils-poster.jpg" alt="The Devils poster" /><br/><br/><a href="https://www.imdb.com/title/tt0066993/">View on IMDb</a>]]></description>
@@ -499,11 +504,6 @@
       <title>The Ballad of Lieutenant Dan</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330966</link>
       <description><![CDATA[Library: Documentaries<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Ballad_of_Lieutenant_Dan-poster.jpg" alt="The Ballad of Lieutenant Dan poster" /><br/><br/><a href="https://www.imdb.com/title/tt43753986/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Of Mice and Men</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330963</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Of_Mice_and_Men-poster.jpg" alt="Of Mice and Men poster" /><br/><br/><a href="https://www.imdb.com/title/tt0105046/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

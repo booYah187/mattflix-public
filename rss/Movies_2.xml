@@ -6,6 +6,11 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>The Guardians of the Galaxy Holiday Special</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333669</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Guardians_of_the_Galaxy_Holiday_Special-poster.jpg" alt="The Guardians of the Galaxy Holiday Special poster" /><br/><br/><a href="https://www.imdb.com/title/tt13623136/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Devils</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333651</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Devils-poster.jpg" alt="The Devils poster" /><br/><br/><a href="https://www.imdb.com/title/tt0066993/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>DreamQuil</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=332753</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/DreamQuil-poster.jpg" alt="DreamQuil poster" /><br/><br/><a href="https://www.imdb.com/title/tt27733119/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Heavy Metal</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332704</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Heavy_Metal-poster.jpg" alt="Heavy Metal poster" /><br/><br/><a href="https://www.imdb.com/title/tt0082509/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
