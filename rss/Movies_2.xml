@@ -6,6 +6,16 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Proxies</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333713</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Proxies-poster.jpg" alt="Proxies poster" /><br/><br/><a href="https://www.imdb.com/title/tt38973703/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Further Mis-Adventures of Cliff Booth</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333681</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Further_Mis-Adventures_of_Cliff_Booth-poster.jpg" alt="The Further Mis-Adventures of Cliff Booth poster" /><br/><br/><a href="https://www.imdb.com/title/tt36408401/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Guardians of the Galaxy Holiday Special</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333669</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Guardians_of_the_Galaxy_Holiday_Special-poster.jpg" alt="The Guardians of the Galaxy Holiday Special poster" /><br/><br/><a href="https://www.imdb.com/title/tt13623136/">View on IMDb</a>]]></description>
@@ -119,16 +129,6 @@
       <title>How to Rob a Bank</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333043</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/How_to_Rob_a_Bank-poster.jpg" alt="How to Rob a Bank poster" /><br/><br/><a href="https://www.imdb.com/title/tt35866986/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Klara and the Sun</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333038</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Klara_and_the_Sun-poster.jpg" alt="Klara and the Sun poster" /><br/><br/><a href="https://www.imdb.com/title/tt14371256/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>DreamQuil</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=332753</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/DreamQuil-poster.jpg" alt="DreamQuil poster" /><br/><br/><a href="https://www.imdb.com/title/tt27733119/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

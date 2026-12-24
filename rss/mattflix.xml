@@ -6,6 +6,16 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Proxies</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333713</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Proxies-poster.jpg" alt="Proxies poster" /><br/><br/><a href="https://www.imdb.com/title/tt38973703/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Further Mis-Adventures of Cliff Booth</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333681</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Further_Mis-Adventures_of_Cliff_Booth-poster.jpg" alt="The Further Mis-Adventures of Cliff Booth poster" /><br/><br/><a href="https://www.imdb.com/title/tt36408401/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Guardians of the Galaxy Holiday Special</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333669</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Guardians_of_the_Galaxy_Holiday_Special-poster.jpg" alt="The Guardians of the Galaxy Holiday Special poster" /><br/><br/><a href="https://www.imdb.com/title/tt13623136/">View on IMDb</a>]]></description>
@@ -494,16 +504,6 @@
       <title>Between Two Ferns: The Movie</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330991</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Between_Two_Ferns_The_Movie-poster.jpg" alt="Between Two Ferns: The Movie poster" /><br/><br/><a href="https://www.imdb.com/title/tt9398640/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Dark Wizard</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330971</link>
-      <description><![CDATA[Library: Documentaries<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Dark_Wizard-poster.jpg" alt="The Dark Wizard poster" /><br/><br/><a href="https://www.imdb.com/title/tt39656291/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Ballad of Lieutenant Dan</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330966</link>
-      <description><![CDATA[Library: Documentaries<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Ballad_of_Lieutenant_Dan-poster.jpg" alt="The Ballad of Lieutenant Dan poster" /><br/><br/><a href="https://www.imdb.com/title/tt43753986/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
