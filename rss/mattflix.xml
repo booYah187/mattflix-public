@@ -6,6 +6,11 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>D.O.A.</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333725</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/D.O.A.-poster.jpg" alt="D.O.A. poster" /><br/><br/><a href="https://www.imdb.com/title/tt0094933/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Proxies</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333713</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Proxies-poster.jpg" alt="Proxies poster" /><br/><br/><a href="https://www.imdb.com/title/tt38973703/">View on IMDb</a>]]></description>
@@ -499,11 +504,6 @@
       <title>Between Two Ferns with Zach Galifianakis</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330992</link>
       <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Between_Two_Ferns_with_Zach_Galifianakis-poster.jpg" alt="Between Two Ferns with Zach Galifianakis poster" /><br/><br/><a href="https://www.imdb.com/title/tt1535002/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Between Two Ferns: The Movie</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330991</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Between_Two_Ferns_The_Movie-poster.jpg" alt="Between Two Ferns: The Movie poster" /><br/><br/><a href="https://www.imdb.com/title/tt9398640/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

@@ -6,6 +6,11 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>D.O.A.</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333725</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/D.O.A.-poster.jpg" alt="D.O.A. poster" /><br/><br/><a href="https://www.imdb.com/title/tt0094933/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Proxies</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333713</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Proxies-poster.jpg" alt="Proxies poster" /><br/><br/><a href="https://www.imdb.com/title/tt38973703/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>Dracula Untold</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333214</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Dracula_Untold-poster.jpg" alt="Dracula Untold poster" /><br/><br/><a href="https://www.imdb.com/title/tt0829150/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>How to Rob a Bank</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333043</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/How_to_Rob_a_Bank-poster.jpg" alt="How to Rob a Bank poster" /><br/><br/><a href="https://www.imdb.com/title/tt35866986/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
