@@ -6,6 +6,11 @@
     <description>Recently added Series from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Nocturne</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333732</link>
+      <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Nocturne-poster.jpg" alt="Nocturne poster" /><br/><br/><a href="https://www.imdb.com/title/tt26598805/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Dark Matter (2024)</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333479</link>
       <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Dark_Matter_(2024)-poster.jpg" alt="Dark Matter (2024) poster" /><br/><br/><a href="https://www.imdb.com/title/tt19231492/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>Santa Clarita Diet</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330605</link>
       <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Santa_Clarita_Diet-poster.jpg" alt="Santa Clarita Diet poster" /><br/><br/><a href="https://www.imdb.com/title/tt5580540/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Brothers (2026)</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330489</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Brothers_(2026)-poster.jpg" alt="Brothers (2026) poster" /><br/><br/><a href="https://www.imdb.com/title/tt6773088/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
