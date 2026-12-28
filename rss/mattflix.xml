@@ -6,6 +6,21 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Jawbone</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333802</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Jawbone-poster.jpg" alt="Jawbone poster" /><br/><br/><a href="https://www.imdb.com/title/tt3582020/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Hellboy</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333800</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Hellboy-poster.jpg" alt="Hellboy poster" /><br/><br/><a href="https://www.imdb.com/title/tt2274648/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Hellboy II: The Golden Army</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333796</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Hellboy_II_The_Golden_Army-poster.jpg" alt="Hellboy II: The Golden Army poster" /><br/><br/><a href="https://www.imdb.com/title/tt0411477/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Nocturne</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333732</link>
       <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Nocturne-poster.jpg" alt="Nocturne poster" /><br/><br/><a href="https://www.imdb.com/title/tt26598805/">View on IMDb</a>]]></description>
@@ -489,21 +504,6 @@
       <title>The Tax Collector</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331058</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Tax_Collector-poster.jpg" alt="The Tax Collector poster" /><br/><br/><a href="https://www.imdb.com/title/tt8461224/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Notorious</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331057</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Notorious-poster.jpg" alt="Notorious poster" /><br/><br/><a href="https://www.imdb.com/title/tt0472198/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Birthday Boys</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331040</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Birthday_Boys-poster.jpg" alt="The Birthday Boys poster" /><br/><br/><a href="https://www.imdb.com/title/tt2764636/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Maggie Moore(s)</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331023</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Maggie_Moore(s)-poster.jpg" alt="Maggie Moore(s) poster" /><br/><br/><a href="https://www.imdb.com/title/tt14181816/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
