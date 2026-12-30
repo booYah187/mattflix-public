@@ -6,6 +6,41 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>The Outlaw Josey Wales</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333820</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Outlaw_Josey_Wales-poster.jpg" alt="The Outlaw Josey Wales poster" /><br/><br/><a href="https://www.imdb.com/title/tt0075029/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>High Plains Drifter</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333819</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/High_Plains_Drifter-poster.jpg" alt="High Plains Drifter poster" /><br/><br/><a href="https://www.imdb.com/title/tt0068699/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Bridges of Madison County</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333818</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Bridges_of_Madison_County-poster.jpg" alt="The Bridges of Madison County poster" /><br/><br/><a href="https://www.imdb.com/title/tt0112579/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Every Which Way But Loose</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333814</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Every_Which_Way_But_Loose-poster.jpg" alt="Every Which Way But Loose poster" /><br/><br/><a href="https://www.imdb.com/title/tt0077523/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Focker In-Law</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333807</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Focker_In-Law-poster.jpg" alt="Focker In-Law poster" /><br/><br/><a href="https://www.imdb.com/title/tt34966140/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Digger</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333806</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Digger-poster.jpg" alt="Digger poster" /><br/><br/><a href="https://www.imdb.com/title/tt31450459/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Hunger Games: Sunrise on the Reaping</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333805</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Hunger_Games_Sunrise_on_the_Reaping-poster.jpg" alt="The Hunger Games: Sunrise on the Reaping poster" /><br/><br/><a href="https://www.imdb.com/title/tt32558705/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Jawbone</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333802</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Jawbone-poster.jpg" alt="Jawbone poster" /><br/><br/><a href="https://www.imdb.com/title/tt3582020/">View on IMDb</a>]]></description>
@@ -469,41 +504,6 @@
       <title>Flickering Lights</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331158</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Flickering_Lights-poster.jpg" alt="Flickering Lights poster" /><br/><br/><a href="https://www.imdb.com/title/tt0236027/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Green Butchers</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331143</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Green_Butchers-poster.jpg" alt="The Green Butchers poster" /><br/><br/><a href="https://www.imdb.com/title/tt0342492/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Brothers</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331141</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Brothers-poster.jpg" alt="Brothers poster" /><br/><br/><a href="https://www.imdb.com/title/tt0765010/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Scary Movie 6</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331128</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Scary_Movie_6-poster.jpg" alt="Scary Movie 6 poster" /><br/><br/><a href="https://www.imdb.com/title/tt32093575/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Con Air</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331107</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Con_Air-poster.jpg" alt="Con Air poster" /><br/><br/><a href="https://www.imdb.com/title/tt0118880/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Men &amp; Chicken</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331099</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Men_&amp;_Chicken-poster.jpg" alt="Men &amp; Chicken poster" /><br/><br/><a href="https://www.imdb.com/title/tt3877674/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Increasingly Poor Decisions of Todd Margaret</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331073</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Increasingly_Poor_Decisions_of_Todd_Margaret-poster.jpg" alt="The Increasingly Poor Decisions of Todd Margaret poster" /><br/><br/><a href="https://www.imdb.com/title/tt1695989/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Tax Collector</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331058</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Tax_Collector-poster.jpg" alt="The Tax Collector poster" /><br/><br/><a href="https://www.imdb.com/title/tt8461224/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

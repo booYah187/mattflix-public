@@ -6,6 +6,41 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>The Outlaw Josey Wales</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333820</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Outlaw_Josey_Wales-poster.jpg" alt="The Outlaw Josey Wales poster" /><br/><br/><a href="https://www.imdb.com/title/tt0075029/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>High Plains Drifter</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333819</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/High_Plains_Drifter-poster.jpg" alt="High Plains Drifter poster" /><br/><br/><a href="https://www.imdb.com/title/tt0068699/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Bridges of Madison County</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333818</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Bridges_of_Madison_County-poster.jpg" alt="The Bridges of Madison County poster" /><br/><br/><a href="https://www.imdb.com/title/tt0112579/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Every Which Way But Loose</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333814</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Every_Which_Way_But_Loose-poster.jpg" alt="Every Which Way But Loose poster" /><br/><br/><a href="https://www.imdb.com/title/tt0077523/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Focker In-Law</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333807</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Focker_In-Law-poster.jpg" alt="Focker In-Law poster" /><br/><br/><a href="https://www.imdb.com/title/tt34966140/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Digger</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333806</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Digger-poster.jpg" alt="Digger poster" /><br/><br/><a href="https://www.imdb.com/title/tt31450459/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Hunger Games: Sunrise on the Reaping</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333805</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Hunger_Games_Sunrise_on_the_Reaping-poster.jpg" alt="The Hunger Games: Sunrise on the Reaping poster" /><br/><br/><a href="https://www.imdb.com/title/tt32558705/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Jawbone</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333802</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Jawbone-poster.jpg" alt="Jawbone poster" /><br/><br/><a href="https://www.imdb.com/title/tt3582020/">View on IMDb</a>]]></description>
@@ -94,41 +129,6 @@
       <title>I Play Rocky </title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333393</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/I_Play_Rocky_-poster.jpg" alt="I Play Rocky  poster" /><br/><br/><a href="https://www.imdb.com/title/tt11995650/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Only Living Pickpocket In New York</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333378</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Only_Living_Pickpocket_In_New_York-poster.jpg" alt="The Only Living Pickpocket In New York poster" /><br/><br/><a href="https://www.imdb.com/title/tt36482679/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Victorian Psycho</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333330</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Victorian_Psycho-poster.jpg" alt="Victorian Psycho poster" /><br/><br/><a href="https://www.imdb.com/title/tt34374553/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Paper Tiger</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333329</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Paper_Tiger-poster.jpg" alt="Paper Tiger poster" /><br/><br/><a href="https://www.imdb.com/title/tt34385689/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Hershey</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333328</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Hershey-poster.jpg" alt="Hershey poster" /><br/><br/><a href="https://www.imdb.com/title/tt17055444/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Best Pancakes in the County</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333311</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Best_Pancakes_in_the_County-poster.jpg" alt="Best Pancakes in the County poster" /><br/><br/><a href="https://www.imdb.com/title/tt38258118/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Antrum</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333293</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Antrum-poster.jpg" alt="Antrum poster" /><br/><br/><a href="https://www.imdb.com/title/tt9213244/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Great Expectations</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333292</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Great_Expectations-poster.jpg" alt="Great Expectations poster" /><br/><br/><a href="https://www.imdb.com/title/tt0119223/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
