@@ -6,6 +6,21 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Rookie of the Year</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333851</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Rookie_of_the_Year-poster.jpg" alt="Rookie of the Year poster" /><br/><br/><a href="https://www.imdb.com/title/tt0107985/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Little Giants</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333844</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Little_Giants-poster.jpg" alt="Little Giants poster" /><br/><br/><a href="https://www.imdb.com/title/tt0110364/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Clint Eastwood: A Cinematic Legacy</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333831</link>
+      <description><![CDATA[Library: Documentaries<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Clint_Eastwood_A_Cinematic_Legacy-poster.jpg" alt="Clint Eastwood: A Cinematic Legacy poster" /><br/><br/><a href="https://www.imdb.com/title/tt15560488/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Outlaw Josey Wales</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333820</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Outlaw_Josey_Wales-poster.jpg" alt="The Outlaw Josey Wales poster" /><br/><br/><a href="https://www.imdb.com/title/tt0075029/">View on IMDb</a>]]></description>
@@ -489,21 +504,6 @@
       <title>Miracle on 34th Street</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331322</link>
       <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Miracle_on_34th_Street-poster.jpg" alt="Miracle on 34th Street poster" /><br/><br/><a href="https://www.imdb.com/title/tt0039628/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>How to Get to Heaven From Belfast</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331170</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/How_to_Get_to_Heaven_From_Belfast-poster.jpg" alt="How to Get to Heaven From Belfast poster" /><br/><br/><a href="https://www.imdb.com/title/tt31709373/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Madden</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331168</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Madden-poster.jpg" alt="Madden poster" /><br/><br/><a href="https://www.imdb.com/title/tt24818230/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Flickering Lights</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331158</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Flickering_Lights-poster.jpg" alt="Flickering Lights poster" /><br/><br/><a href="https://www.imdb.com/title/tt0236027/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

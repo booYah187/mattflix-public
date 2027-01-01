@@ -6,6 +6,11 @@
     <description>Recently added Documentaries from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Clint Eastwood: A Cinematic Legacy</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333831</link>
+      <description><![CDATA[Library: Documentaries<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Clint_Eastwood_A_Cinematic_Legacy-poster.jpg" alt="Clint Eastwood: A Cinematic Legacy poster" /><br/><br/><a href="https://www.imdb.com/title/tt15560488/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Dark Wizard</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330971</link>
       <description><![CDATA[Library: Documentaries<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Dark_Wizard-poster.jpg" alt="The Dark Wizard poster" /><br/><br/><a href="https://www.imdb.com/title/tt39656291/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>A Decade Under the Influence</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=324300</link>
       <description><![CDATA[Library: Documentaries<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/A_Decade_Under_the_Influence-poster.jpg" alt="A Decade Under the Influence poster" /><br/><br/><a href="https://www.imdb.com/title/tt0342275/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Waking Sleeping Beauty</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=324297</link>
-      <description><![CDATA[Library: Documentaries<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Waking_Sleeping_Beauty-poster.jpg" alt="Waking Sleeping Beauty poster" /><br/><br/><a href="https://www.imdb.com/title/tt1159961/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

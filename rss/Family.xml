@@ -6,6 +6,16 @@
     <description>Recently added Family from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Rookie of the Year</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333851</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Rookie_of_the_Year-poster.jpg" alt="Rookie of the Year poster" /><br/><br/><a href="https://www.imdb.com/title/tt0107985/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Little Giants</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333844</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Little_Giants-poster.jpg" alt="Little Giants poster" /><br/><br/><a href="https://www.imdb.com/title/tt0110364/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Soul</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333462</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Soul-poster.jpg" alt="Soul poster" /><br/><br/><a href="https://www.imdb.com/title/tt2948372/">View on IMDb</a>]]></description>
@@ -119,16 +129,6 @@
       <title>Coraline</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=329650</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Coraline-poster.jpg" alt="Coraline poster" /><br/><br/><a href="https://www.imdb.com/title/tt0327597/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Small Soldiers</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=329385</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Small_Soldiers-poster.jpg" alt="Small Soldiers poster" /><br/><br/><a href="https://www.imdb.com/title/tt0122718/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Space Jam</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=329182</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Space_Jam-poster.jpg" alt="Space Jam poster" /><br/><br/><a href="https://www.imdb.com/title/tt0117705/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
