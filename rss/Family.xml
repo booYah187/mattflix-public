@@ -6,6 +6,21 @@
     <description>Recently added Family from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Flipper</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333857</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Flipper-poster.jpg" alt="Flipper poster" /><br/><br/><a href="https://www.imdb.com/title/tt0116322/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>LadyBugs</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333854</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/LadyBugs-poster.jpg" alt="LadyBugs poster" /><br/><br/><a href="https://www.imdb.com/title/tt0104670/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Little Big League</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333853</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Little_Big_League-poster.jpg" alt="Little Big League poster" /><br/><br/><a href="https://www.imdb.com/title/tt0110363/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Rookie of the Year</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333851</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Rookie_of_the_Year-poster.jpg" alt="Rookie of the Year poster" /><br/><br/><a href="https://www.imdb.com/title/tt0107985/">View on IMDb</a>]]></description>
@@ -114,21 +129,6 @@
       <title>Halloweentown</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=330334</link>
       <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Halloweentown-poster.jpg" alt="Halloweentown poster" /><br/><br/><a href="https://www.imdb.com/title/tt0173886/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Water, Water Every Hare</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330214</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Water,_Water_Every_Hare-poster.jpg" alt="Water, Water Every Hare poster" /><br/><br/><a href="https://www.imdb.com/title/tt0045315/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Hair-Raising Hare</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=330213</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Hair-Raising_Hare-poster.jpg" alt="Hair-Raising Hare poster" /><br/><br/><a href="https://www.imdb.com/title/tt0038586/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Coraline</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=329650</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Coraline-poster.jpg" alt="Coraline poster" /><br/><br/><a href="https://www.imdb.com/title/tt0327597/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

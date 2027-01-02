@@ -6,6 +6,11 @@
     <description>Recently added Documentaries from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>The Imagineering Story</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333860</link>
+      <description><![CDATA[Library: Documentaries<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Imagineering_Story-poster.jpg" alt="The Imagineering Story poster" /><br/><br/><a href="https://www.imdb.com/title/tt9331982/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Clint Eastwood: A Cinematic Legacy</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333831</link>
       <description><![CDATA[Library: Documentaries<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Clint_Eastwood_A_Cinematic_Legacy-poster.jpg" alt="Clint Eastwood: A Cinematic Legacy poster" /><br/><br/><a href="https://www.imdb.com/title/tt15560488/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>Milius</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=324348</link>
       <description><![CDATA[Library: Documentaries<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Milius-poster.jpg" alt="Milius poster" /><br/><br/><a href="https://www.imdb.com/title/tt2370224/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>A Decade Under the Influence</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=324300</link>
-      <description><![CDATA[Library: Documentaries<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/A_Decade_Under_the_Influence-poster.jpg" alt="A Decade Under the Influence poster" /><br/><br/><a href="https://www.imdb.com/title/tt0342275/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

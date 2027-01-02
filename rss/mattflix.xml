@@ -6,6 +6,31 @@
     <description>100 most recent items across all Emby libraries</description>
     <language>en-us</language>
     <item>
+      <title>Punch-Drunk Love</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333869</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Punch-Drunk_Love-poster.jpg" alt="Punch-Drunk Love poster" /><br/><br/><a href="https://www.imdb.com/title/tt0272338/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>The Imagineering Story</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333860</link>
+      <description><![CDATA[Library: Documentaries<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Imagineering_Story-poster.jpg" alt="The Imagineering Story poster" /><br/><br/><a href="https://www.imdb.com/title/tt9331982/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Flipper</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333857</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Flipper-poster.jpg" alt="Flipper poster" /><br/><br/><a href="https://www.imdb.com/title/tt0116322/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>LadyBugs</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333854</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/LadyBugs-poster.jpg" alt="LadyBugs poster" /><br/><br/><a href="https://www.imdb.com/title/tt0104670/">View on IMDb</a>]]></description>
+    </item>
+    <item>
+      <title>Little Big League</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333853</link>
+      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Little_Big_League-poster.jpg" alt="Little Big League poster" /><br/><br/><a href="https://www.imdb.com/title/tt0110363/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>Rookie of the Year</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333851</link>
       <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Rookie_of_the_Year-poster.jpg" alt="Rookie of the Year poster" /><br/><br/><a href="https://www.imdb.com/title/tt0107985/">View on IMDb</a>]]></description>
@@ -479,31 +504,6 @@
       <title>Casper</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=331419</link>
       <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Casper-poster.jpg" alt="Casper poster" /><br/><br/><a href="https://www.imdb.com/title/tt0112642/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>How the Grinch Stole Christmas!</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331410</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/How_the_Grinch_Stole_Christmas!-poster.jpg" alt="How the Grinch Stole Christmas! poster" /><br/><br/><a href="https://www.imdb.com/title/tt0060345/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Altruists</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331325</link>
-      <description><![CDATA[Library: Series<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Altruists-poster.jpg" alt="The Altruists poster" /><br/><br/><a href="https://www.imdb.com/title/tt36786185/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>The Best Christmas Pageant Ever</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331323</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Best_Christmas_Pageant_Ever-poster.jpg" alt="The Best Christmas Pageant Ever poster" /><br/><br/><a href="https://www.imdb.com/title/tt29768335/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Eyes Wide Shut</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331313</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Eyes_Wide_Shut-poster.jpg" alt="Eyes Wide Shut poster" /><br/><br/><a href="https://www.imdb.com/title/tt0120663/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>Miracle on 34th Street</title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=331322</link>
-      <description><![CDATA[Library: Family<br/><br/><img src="https://blacklungindustries.ddns.net/gitea/mattyj513/mattflix-public/raw/branch/main/rss/posters/Miracle_on_34th_Street-poster.jpg" alt="Miracle on 34th Street poster" /><br/><br/><a href="https://www.imdb.com/title/tt0039628/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>

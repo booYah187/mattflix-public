@@ -6,6 +6,11 @@
     <description>Recently added Movies from mattflix</description>
     <language>en-us</language>
     <item>
+      <title>Punch-Drunk Love</title>
+      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333869</link>
+      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/Punch-Drunk_Love-poster.jpg" alt="Punch-Drunk Love poster" /><br/><br/><a href="https://www.imdb.com/title/tt0272338/">View on IMDb</a>]]></description>
+    </item>
+    <item>
       <title>The Outlaw Josey Wales</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333820</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Outlaw_Josey_Wales-poster.jpg" alt="The Outlaw Josey Wales poster" /><br/><br/><a href="https://www.imdb.com/title/tt0075029/">View on IMDb</a>]]></description>
@@ -124,11 +129,6 @@
       <title>The Graduate</title>
       <link>http://192.168.1.16:8096/web/index.html#!/item?id=333418</link>
       <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/The_Graduate-poster.jpg" alt="The Graduate poster" /><br/><br/><a href="https://www.imdb.com/title/tt0061722/">View on IMDb</a>]]></description>
-    </item>
-    <item>
-      <title>I Play Rocky </title>
-      <link>http://192.168.1.16:8096/web/index.html#!/item?id=333393</link>
-      <description><![CDATA[Library: Movies<br/><br/><img src="http://192.168.1 205:8111/mattyj513/mattflix-public/raw/branch/main/rss/posters/I_Play_Rocky_-poster.jpg" alt="I Play Rocky  poster" /><br/><br/><a href="https://www.imdb.com/title/tt11995650/">View on IMDb</a>]]></description>
     </item>
   </channel>
 </rss>
